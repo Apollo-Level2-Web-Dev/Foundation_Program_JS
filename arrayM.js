@@ -14,7 +14,7 @@ let totalPrice = products.reduce((acc, current) => {
 // console.log(totalPrice);
 
 // let sorted = [10, 30, 600, 35, 900, 20].sort((a, b) => a - b); asc
-// let sorted = [10, 30, 600, 35, 900, 20].sort((a, b) => a - b); desc
+// let sorted = [10, 30, 600, 35, 900, 20].sort((a, b) => b - a); desc
 
 let sorted = products.sort((a, b) => b.price - a.price);
 // console.log(sorted);
